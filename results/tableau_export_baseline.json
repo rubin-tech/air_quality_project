@@ -1,0 +1,169 @@
+{
+  "best_regression_models.csv": {
+    "columns": [
+      "Target",
+      "Model",
+      "RMSE",
+      "MAE",
+      "R2"
+    ],
+    "rows": 4,
+    "sha256": "717ba1566de507da82840d7a0cf610b894e5122dc4bdfab6e090af63a975e105"
+  },
+  "cleaned_air_quality_data.csv": {
+    "columns": [
+      "stn_code",
+      "sampling_date",
+      "state",
+      "location",
+      "agency",
+      "type",
+      "so2",
+      "no2",
+      "rspm",
+      "spm",
+      "location_monitoring_station",
+      "pm2_5",
+      "date",
+      "year",
+      "month",
+      "type_group"
+    ],
+    "rows": 435068,
+    "sha256": "dbda87217c8edf1115357ad125e89b9f8948075983cceb0e92cfcd2e221c177c"
+  },
+  "missing_values_after_cleaning.csv": {
+    "columns": [
+      "column",
+      "missing_count",
+      "total_rows",
+      "missing_percent"
+    ],
+    "rows": 16,
+    "sha256": "2b5266bd5dbbb04b8f6b7ecbd8b94091eb838e737afe11fe5e84d1d6d9329475"
+  },
+  "missing_values_before_cleaning.csv": {
+    "columns": [
+      "column",
+      "missing_count",
+      "total_rows",
+      "missing_percent"
+    ],
+    "rows": 13,
+    "sha256": "acaa51151b06760ff3a1452aeb91a2bdce9fbcc30d9a4dbc32e6516843dac35a"
+  },
+  "monthly_pollutant_trends.csv": {
+    "columns": [
+      "year_month",
+      "year",
+      "month",
+      "record_count",
+      "mean_so2",
+      "mean_no2",
+      "mean_rspm",
+      "mean_spm",
+      "n_so2",
+      "n_no2",
+      "n_rspm",
+      "n_spm"
+    ],
+    "rows": 346,
+    "sha256": "187915b2cca2f42168401b3cf13a992af5b2ecacbe312ff1e2e8ff8f372a8a18"
+  },
+  "pollutant_correlations.csv": {
+    "columns": [
+      "pollutant_1",
+      "pollutant_2",
+      "pearson_correlation",
+      "pairs_used"
+    ],
+    "rows": 10,
+    "sha256": "12fa2b1bcb2f6589facd01dc04954742ca4b71aa134b7e89a37e0218da2c458f"
+  },
+  "pollution_type_summary.csv": {
+    "columns": [
+      "type",
+      "record_count",
+      "mean_so2",
+      "mean_no2",
+      "mean_rspm",
+      "mean_spm",
+      "n_so2",
+      "n_no2",
+      "n_rspm",
+      "n_spm"
+    ],
+    "rows": 11,
+    "sha256": "19e92e9bbc0238dc31c49d917666995f53b4007a1b801b8882adf40df970a78d"
+  },
+  "regression_feature_importance.csv": {
+    "columns": [
+      "Target",
+      "Model",
+      "Feature",
+      "Feature_Group",
+      "Importance"
+    ],
+    "rows": 585,
+    "sha256": "6e19790da8e440801623a4fec9cb8f1b3e1f6a761a3794d881184db2e72a1aca"
+  },
+  "regression_model_performance.csv": {
+    "columns": [
+      "Target",
+      "Model",
+      "RMSE",
+      "MAE",
+      "R2"
+    ],
+    "rows": 16,
+    "sha256": "195fced38fee921e31fc7c1a6f6b44eabf848b488034d13175462cf63193290d"
+  },
+  "regression_predictions.csv": {
+    "columns": [
+      "Target",
+      "Model",
+      "Actual",
+      "Predicted",
+      "Residual",
+      "Absolute_Error"
+    ],
+    "rows": 48476,
+    "sha256": "b49606f6359ccfe5db3344fff533769707c2f08f3d54d26d9a8935ea8a995be1"
+  },
+  "regression_residual_summary.csv": {
+    "columns": [
+      "Target",
+      "Model",
+      "Records",
+      "Mean_Residual",
+      "Std_Residual",
+      "P05_Residual",
+      "Median_Residual",
+      "P95_Residual",
+      "Min_Residual",
+      "Max_Residual",
+      "MAE",
+      "RMSE",
+      "Share_Under_Predicted"
+    ],
+    "rows": 4,
+    "sha256": "6f1717e0c518a41b5c9ad1a6a13a27f403e36ec85036fd22caef839b9b6e3818"
+  },
+  "state_pollution_summary.csv": {
+    "columns": [
+      "state",
+      "record_count",
+      "distinct_locations",
+      "mean_so2",
+      "mean_no2",
+      "mean_rspm",
+      "mean_spm",
+      "n_so2",
+      "n_no2",
+      "n_rspm",
+      "n_spm"
+    ],
+    "rows": 37,
+    "sha256": "80c6f44f220c3f957830fd7989b07893757aa09d69c757eb0a4c48f54ada5193"
+  }
+}

@@ -1,0 +1,586 @@
+Target,Model,Feature,Feature_Group,Importance
+NO2,Decision Tree,state_encoded_West Bengal,state,0.3222588304102413
+NO2,Decision Tree,so2_imputed,so2,0.2601994787260727
+NO2,Decision Tree,rspm_imputed,rspm,0.14470330290811165
+NO2,Decision Tree,state_encoded_Delhi,state,0.10078828346342597
+NO2,Decision Tree,year_imputed,year,0.06324578592386682
+NO2,Decision Tree,state_encoded_Rajasthan,state,0.021456746143533233
+NO2,Decision Tree,state_encoded_Maharashtra,state,0.01961871246187319
+NO2,Decision Tree,month_imputed,month,0.01662263837218365
+NO2,Decision Tree,state_encoded_Jharkhand,state,0.010329488002548265
+NO2,Decision Tree,"type_encoded_Residential, Rural and other Areas",type,0.005018482747053237
+NO2,Decision Tree,type_encoded_Unknown,type,0.004119617007848978
+NO2,Decision Tree,state_encoded_Haryana,state,0.004040005012779814
+NO2,Decision Tree,state_encoded_Assam,state,0.0038722630056827177
+NO2,Decision Tree,state_encoded_Uttar Pradesh,state,0.00341316980554702
+NO2,Decision Tree,state_encoded_Andhra Pradesh,state,0.0030992731410180636
+NO2,Decision Tree,state_encoded_Himachal Pradesh,state,0.002941692740841874
+NO2,Decision Tree,state_encoded_Madhya Pradesh,state,0.0026990416258814392
+NO2,Decision Tree,state_encoded_Bihar,state,0.0022649719790336824
+NO2,Decision Tree,state_encoded_Tamil Nadu,state,0.002148911120450788
+NO2,Decision Tree,state_encoded_Gujarat,state,0.0020566591144702195
+NO2,Decision Tree,type_encoded_Industrial Area,type,0.0013590033011095651
+NO2,Decision Tree,state_encoded_Meghalaya,state,0.0012003569448847046
+NO2,Decision Tree,type_encoded_RIRUO,type,9.655562307718478E-4
+NO2,Decision Tree,state_encoded_Chandigarh,state,9.139312170365951E-4
+NO2,Decision Tree,type_encoded_Residential and others,type,6.637985937326186E-4
+NO2,Decision Tree,state_encoded_Punjab,state,0.0
+NO2,Decision Tree,state_encoded_Kerala,state,0.0
+NO2,Decision Tree,state_encoded_Odisha,state,0.0
+NO2,Decision Tree,state_encoded_Karnataka,state,0.0
+NO2,Decision Tree,state_encoded_Chhattisgarh,state,0.0
+NO2,Decision Tree,state_encoded_Goa,state,0.0
+NO2,Decision Tree,state_encoded_Mizoram,state,0.0
+NO2,Decision Tree,state_encoded_Telangana,state,0.0
+NO2,Decision Tree,state_encoded_Puducherry,state,0.0
+NO2,Decision Tree,state_encoded_Nagaland,state,0.0
+NO2,Decision Tree,state_encoded_Jammu & Kashmir,state,0.0
+NO2,Decision Tree,state_encoded_Uttarakhand,state,0.0
+NO2,Decision Tree,state_encoded_Dadra & Nagar Haveli,state,0.0
+NO2,Decision Tree,state_encoded_Daman & Diu,state,0.0
+NO2,Decision Tree,state_encoded_Uttaranchal,state,0.0
+NO2,Decision Tree,state_encoded_Manipur,state,0.0
+NO2,Decision Tree,state_encoded_Arunachal Pradesh,state,0.0
+NO2,Decision Tree,state_encoded___unknown,state,0.0
+NO2,Decision Tree,type_encoded_Industrial Areas,type,0.0
+NO2,Decision Tree,type_encoded_Sensitive Area,type,0.0
+NO2,Decision Tree,type_encoded_Sensitive Areas,type,0.0
+NO2,Decision Tree,type_encoded_Sensitive,type,0.0
+NO2,Decision Tree,type_encoded_Industrial,type,0.0
+NO2,Decision Tree,type_encoded_Residential,type,0.0
+NO2,Decision Tree,type_encoded___unknown,type,0.0
+NO2,Gradient-Boosted Trees,so2_imputed,so2,0.20847339170919868
+NO2,Gradient-Boosted Trees,rspm_imputed,rspm,0.13061743006708143
+NO2,Gradient-Boosted Trees,year_imputed,year,0.1298501323427548
+NO2,Gradient-Boosted Trees,state_encoded_West Bengal,state,0.11526982893807743
+NO2,Gradient-Boosted Trees,state_encoded_Rajasthan,state,0.07468277255928671
+NO2,Gradient-Boosted Trees,state_encoded_Delhi,state,0.05216011590964072
+NO2,Gradient-Boosted Trees,state_encoded_Jharkhand,state,0.04461966614246864
+NO2,Gradient-Boosted Trees,state_encoded_Assam,state,0.022142521363516774
+NO2,Gradient-Boosted Trees,state_encoded_Maharashtra,state,0.020375457961473928
+NO2,Gradient-Boosted Trees,state_encoded_Madhya Pradesh,state,0.01705395009625551
+NO2,Gradient-Boosted Trees,state_encoded_Punjab,state,0.01604154254878174
+NO2,Gradient-Boosted Trees,month_imputed,month,0.015548208167000727
+NO2,Gradient-Boosted Trees,state_encoded_Tamil Nadu,state,0.015191870799479095
+NO2,Gradient-Boosted Trees,state_encoded_Bihar,state,0.013745922266636384
+NO2,Gradient-Boosted Trees,state_encoded_Himachal Pradesh,state,0.012317582845789238
+NO2,Gradient-Boosted Trees,state_encoded_Andhra Pradesh,state,0.010842617382588805
+NO2,Gradient-Boosted Trees,state_encoded_Gujarat,state,0.009920928275539944
+NO2,Gradient-Boosted Trees,type_encoded_Industrial Area,type,0.009524434880310307
+NO2,Gradient-Boosted Trees,type_encoded_Unknown,type,0.009494264930518454
+NO2,Gradient-Boosted Trees,state_encoded_Meghalaya,state,0.009350163842183167
+NO2,Gradient-Boosted Trees,state_encoded_Karnataka,state,0.008379096201308965
+NO2,Gradient-Boosted Trees,state_encoded_Nagaland,state,0.0068962862442847155
+NO2,Gradient-Boosted Trees,state_encoded_Mizoram,state,0.006712328949649576
+NO2,Gradient-Boosted Trees,"type_encoded_Residential, Rural and other Areas",type,0.005977090013650983
+NO2,Gradient-Boosted Trees,state_encoded_Haryana,state,0.004695049674396247
+NO2,Gradient-Boosted Trees,state_encoded_Uttar Pradesh,state,0.00465980037318491
+NO2,Gradient-Boosted Trees,state_encoded_Jammu & Kashmir,state,0.004218815848172192
+NO2,Gradient-Boosted Trees,state_encoded_Goa,state,0.004131968245147668
+NO2,Gradient-Boosted Trees,state_encoded_Puducherry,state,0.003629786384137956
+NO2,Gradient-Boosted Trees,state_encoded_Telangana,state,0.003412812815007835
+NO2,Gradient-Boosted Trees,type_encoded_Industrial Areas,type,0.0031030874641339063
+NO2,Gradient-Boosted Trees,state_encoded_Chandigarh,state,0.0018013895680294909
+NO2,Gradient-Boosted Trees,state_encoded_Uttarakhand,state,0.0017120009179100774
+NO2,Gradient-Boosted Trees,type_encoded_Sensitive Areas,type,7.294951990210735E-4
+NO2,Gradient-Boosted Trees,type_encoded_RIRUO,type,6.744751207149057E-4
+NO2,Gradient-Boosted Trees,state_encoded_Kerala,state,6.519230337477717E-4
+NO2,Gradient-Boosted Trees,type_encoded_Residential,type,5.544716556453864E-4
+NO2,Gradient-Boosted Trees,type_encoded_Sensitive,type,5.043931077652394E-4
+NO2,Gradient-Boosted Trees,type_encoded_Residential and others,type,3.329261555086966E-4
+NO2,Gradient-Boosted Trees,state_encoded_Odisha,state,0.0
+NO2,Gradient-Boosted Trees,state_encoded_Chhattisgarh,state,0.0
+NO2,Gradient-Boosted Trees,state_encoded_Dadra & Nagar Haveli,state,0.0
+NO2,Gradient-Boosted Trees,state_encoded_Daman & Diu,state,0.0
+NO2,Gradient-Boosted Trees,state_encoded_Uttaranchal,state,0.0
+NO2,Gradient-Boosted Trees,state_encoded_Manipur,state,0.0
+NO2,Gradient-Boosted Trees,state_encoded_Arunachal Pradesh,state,0.0
+NO2,Gradient-Boosted Trees,state_encoded___unknown,state,0.0
+NO2,Gradient-Boosted Trees,type_encoded_Sensitive Area,type,0.0
+NO2,Gradient-Boosted Trees,type_encoded_Industrial,type,0.0
+NO2,Gradient-Boosted Trees,type_encoded___unknown,type,0.0
+NO2,Random Forest,state_encoded_West Bengal,state,0.3593052850864239
+NO2,Random Forest,so2_imputed,so2,0.25221498242832696
+NO2,Random Forest,rspm_imputed,rspm,0.13788209206961033
+NO2,Random Forest,state_encoded_Delhi,state,0.09091194089884498
+NO2,Random Forest,year_imputed,year,0.04037356258083211
+NO2,Random Forest,state_encoded_Maharashtra,state,0.020890275183921295
+NO2,Random Forest,state_encoded_Rajasthan,state,0.01474189508751671
+NO2,Random Forest,month_imputed,month,0.012903238231920418
+NO2,Random Forest,state_encoded_Himachal Pradesh,state,0.009924762937865572
+NO2,Random Forest,state_encoded_Assam,state,0.009580263765905485
+NO2,Random Forest,state_encoded_Jharkhand,state,0.006459896169024143
+NO2,Random Forest,state_encoded_Kerala,state,0.005722385022044582
+NO2,Random Forest,state_encoded_Uttar Pradesh,state,0.005088599295982235
+NO2,Random Forest,state_encoded_Madhya Pradesh,state,0.004414033407423179
+NO2,Random Forest,state_encoded_Tamil Nadu,state,0.003886350721582772
+NO2,Random Forest,state_encoded_Gujarat,state,0.003568826169646234
+NO2,Random Forest,type_encoded_Industrial Area,type,0.0033151983792394767
+NO2,Random Forest,state_encoded_Odisha,state,0.0025526256504305156
+NO2,Random Forest,"type_encoded_Residential, Rural and other Areas",type,0.002455257763429467
+NO2,Random Forest,state_encoded_Mizoram,state,0.0020295773097253745
+NO2,Random Forest,type_encoded_Industrial Areas,type,0.0016837446990220248
+NO2,Random Forest,type_encoded_RIRUO,type,0.0015982555859892977
+NO2,Random Forest,state_encoded_Meghalaya,state,0.00157583349812225
+NO2,Random Forest,type_encoded_Residential and others,type,0.0011271670956160408
+NO2,Random Forest,state_encoded_Punjab,state,8.178718065539991E-4
+NO2,Random Forest,state_encoded_Chandigarh,state,5.93958667849521E-4
+NO2,Random Forest,type_encoded_Unknown,type,5.891082538620991E-4
+NO2,Random Forest,state_encoded_Nagaland,state,5.758514529736232E-4
+NO2,Random Forest,state_encoded_Andhra Pradesh,state,5.290132634560408E-4
+NO2,Random Forest,state_encoded_Goa,state,5.253539754615323E-4
+NO2,Random Forest,state_encoded_Haryana,state,5.21443671117582E-4
+NO2,Random Forest,state_encoded_Karnataka,state,3.962399394611331E-4
+NO2,Random Forest,state_encoded_Puducherry,state,3.4909971550831987E-4
+NO2,Random Forest,state_encoded_Bihar,state,2.783242387226309E-4
+NO2,Random Forest,state_encoded_Jammu & Kashmir,state,1.4050609949810774E-4
+NO2,Random Forest,type_encoded_Residential,type,1.0482866151231485E-4
+NO2,Random Forest,type_encoded_Industrial,type,8.354363395599247E-5
+NO2,Random Forest,type_encoded_Sensitive Areas,type,7.240013381170767E-5
+NO2,Random Forest,type_encoded_Sensitive Area,type,7.030406468271862E-5
+NO2,Random Forest,state_encoded_Telangana,state,5.3114781777371944E-5
+NO2,Random Forest,type_encoded_Sensitive,type,4.0821176717861753E-5
+NO2,Random Forest,state_encoded_Uttarakhand,state,3.4941656330662334E-5
+NO2,Random Forest,state_encoded_Chhattisgarh,state,1.7225768301417334E-5
+NO2,Random Forest,state_encoded_Dadra & Nagar Haveli,state,0.0
+NO2,Random Forest,state_encoded_Daman & Diu,state,0.0
+NO2,Random Forest,state_encoded_Uttaranchal,state,0.0
+NO2,Random Forest,state_encoded_Manipur,state,0.0
+NO2,Random Forest,state_encoded_Arunachal Pradesh,state,0.0
+NO2,Random Forest,state_encoded___unknown,state,0.0
+NO2,Random Forest,type_encoded___unknown,type,0.0
+RSPM,Decision Tree,no2_imputed,no2,0.41542070995288694
+RSPM,Decision Tree,state_encoded_Uttar Pradesh,state,0.16138707993438586
+RSPM,Decision Tree,state_encoded_Punjab,state,0.09878892502332198
+RSPM,Decision Tree,so2_imputed,so2,0.04762600305670894
+RSPM,Decision Tree,year_imputed,year,0.04714453854592556
+RSPM,Decision Tree,state_encoded_Delhi,state,0.04372305831644626
+RSPM,Decision Tree,state_encoded_Rajasthan,state,0.03819027541970619
+RSPM,Decision Tree,month_imputed,month,0.03135762177873899
+RSPM,Decision Tree,state_encoded_Jharkhand,state,0.02144032306547182
+RSPM,Decision Tree,state_encoded_Madhya Pradesh,state,0.019512207752674874
+RSPM,Decision Tree,state_encoded_Kerala,state,0.01921609027157057
+RSPM,Decision Tree,state_encoded_Chhattisgarh,state,0.01714054263124485
+RSPM,Decision Tree,state_encoded_Tamil Nadu,state,0.007460211234886648
+RSPM,Decision Tree,type_encoded_Industrial Areas,type,0.006473863611863667
+RSPM,Decision Tree,type_encoded_Industrial Area,type,0.005844919688125634
+RSPM,Decision Tree,type_encoded_Sensitive Areas,type,0.00563762826491393
+RSPM,Decision Tree,state_encoded_West Bengal,state,0.004310929508414112
+RSPM,Decision Tree,state_encoded_Maharashtra,state,0.0028630116894163677
+RSPM,Decision Tree,"type_encoded_Residential, Rural and other Areas",type,0.002130445270844619
+RSPM,Decision Tree,type_encoded_Sensitive Area,type,0.00173445644998063
+RSPM,Decision Tree,state_encoded_Nagaland,state,9.33271178884425E-4
+RSPM,Decision Tree,state_encoded_Jammu & Kashmir,state,8.724831288115673E-4
+RSPM,Decision Tree,type_encoded_Residential and others,type,7.914042247755275E-4
+RSPM,Decision Tree,state_encoded_Andhra Pradesh,state,0.0
+RSPM,Decision Tree,state_encoded_Assam,state,0.0
+RSPM,Decision Tree,state_encoded_Gujarat,state,0.0
+RSPM,Decision Tree,state_encoded_Himachal Pradesh,state,0.0
+RSPM,Decision Tree,state_encoded_Odisha,state,0.0
+RSPM,Decision Tree,state_encoded_Karnataka,state,0.0
+RSPM,Decision Tree,state_encoded_Chandigarh,state,0.0
+RSPM,Decision Tree,state_encoded_Goa,state,0.0
+RSPM,Decision Tree,state_encoded_Mizoram,state,0.0
+RSPM,Decision Tree,state_encoded_Meghalaya,state,0.0
+RSPM,Decision Tree,state_encoded_Telangana,state,0.0
+RSPM,Decision Tree,state_encoded_Puducherry,state,0.0
+RSPM,Decision Tree,state_encoded_Haryana,state,0.0
+RSPM,Decision Tree,state_encoded_Uttarakhand,state,0.0
+RSPM,Decision Tree,state_encoded_Bihar,state,0.0
+RSPM,Decision Tree,state_encoded_Dadra & Nagar Haveli,state,0.0
+RSPM,Decision Tree,state_encoded_Daman & Diu,state,0.0
+RSPM,Decision Tree,state_encoded_Uttaranchal,state,0.0
+RSPM,Decision Tree,state_encoded_Arunachal Pradesh,state,0.0
+RSPM,Decision Tree,state_encoded_Manipur,state,0.0
+RSPM,Decision Tree,state_encoded___unknown,state,0.0
+RSPM,Decision Tree,type_encoded_RIRUO,type,0.0
+RSPM,Decision Tree,type_encoded_Unknown,type,0.0
+RSPM,Decision Tree,type_encoded___unknown,type,0.0
+RSPM,Gradient-Boosted Trees,no2_imputed,no2,0.22259109108955244
+RSPM,Gradient-Boosted Trees,month_imputed,month,0.11700064993138226
+RSPM,Gradient-Boosted Trees,so2_imputed,so2,0.07719699199959176
+RSPM,Gradient-Boosted Trees,year_imputed,year,0.06603085917083386
+RSPM,Gradient-Boosted Trees,state_encoded_Uttar Pradesh,state,0.04497061404810235
+RSPM,Gradient-Boosted Trees,state_encoded_Kerala,state,0.03835186701946197
+RSPM,Gradient-Boosted Trees,state_encoded_Rajasthan,state,0.03639621255054173
+RSPM,Gradient-Boosted Trees,state_encoded_Tamil Nadu,state,0.033002311602931704
+RSPM,Gradient-Boosted Trees,state_encoded_Jharkhand,state,0.032795813812150555
+RSPM,Gradient-Boosted Trees,state_encoded_West Bengal,state,0.032470412960924
+RSPM,Gradient-Boosted Trees,state_encoded_Chhattisgarh,state,0.02935515998600827
+RSPM,Gradient-Boosted Trees,state_encoded_Madhya Pradesh,state,0.02658059283425176
+RSPM,Gradient-Boosted Trees,state_encoded_Punjab,state,0.025378402623512736
+RSPM,Gradient-Boosted Trees,state_encoded_Delhi,state,0.022362857123604283
+RSPM,Gradient-Boosted Trees,state_encoded_Assam,state,0.019998540205941343
+RSPM,Gradient-Boosted Trees,state_encoded_Haryana,state,0.019806579661274318
+RSPM,Gradient-Boosted Trees,state_encoded_Himachal Pradesh,state,0.017256200664873655
+RSPM,Gradient-Boosted Trees,type_encoded_Industrial Area,type,0.015353615297834527
+RSPM,Gradient-Boosted Trees,state_encoded_Uttarakhand,state,0.014827989782743576
+RSPM,Gradient-Boosted Trees,type_encoded_Residential and others,type,0.014239370013489051
+RSPM,Gradient-Boosted Trees,state_encoded_Maharashtra,state,0.012297980147961043
+RSPM,Gradient-Boosted Trees,type_encoded_Industrial Areas,type,0.012073107196488386
+RSPM,Gradient-Boosted Trees,state_encoded_Karnataka,state,0.01055778157206104
+RSPM,Gradient-Boosted Trees,state_encoded_Andhra Pradesh,state,0.009419864929795407
+RSPM,Gradient-Boosted Trees,state_encoded_Puducherry,state,0.008851353210448679
+RSPM,Gradient-Boosted Trees,type_encoded_Sensitive Areas,type,0.0071769921126311155
+RSPM,Gradient-Boosted Trees,state_encoded_Mizoram,state,0.005010629840068225
+RSPM,Gradient-Boosted Trees,state_encoded_Jammu & Kashmir,state,0.004374317736262578
+RSPM,Gradient-Boosted Trees,state_encoded_Gujarat,state,0.004016027599206007
+RSPM,Gradient-Boosted Trees,"type_encoded_Residential, Rural and other Areas",type,0.0036902840884371407
+RSPM,Gradient-Boosted Trees,state_encoded_Bihar,state,0.003485750650268339
+RSPM,Gradient-Boosted Trees,state_encoded_Goa,state,0.0032203795469214116
+RSPM,Gradient-Boosted Trees,state_encoded_Odisha,state,0.0029308470315603896
+RSPM,Gradient-Boosted Trees,state_encoded_Nagaland,state,0.002063588197361182
+RSPM,Gradient-Boosted Trees,type_encoded_Sensitive Area,type,0.0019928504307001114
+RSPM,Gradient-Boosted Trees,state_encoded_Chandigarh,state,0.0015253283028661309
+RSPM,Gradient-Boosted Trees,state_encoded_Meghalaya,state,0.0013467850279564434
+RSPM,Gradient-Boosted Trees,state_encoded_Telangana,state,0.0
+RSPM,Gradient-Boosted Trees,state_encoded_Dadra & Nagar Haveli,state,0.0
+RSPM,Gradient-Boosted Trees,state_encoded_Daman & Diu,state,0.0
+RSPM,Gradient-Boosted Trees,state_encoded_Uttaranchal,state,0.0
+RSPM,Gradient-Boosted Trees,state_encoded_Arunachal Pradesh,state,0.0
+RSPM,Gradient-Boosted Trees,state_encoded_Manipur,state,0.0
+RSPM,Gradient-Boosted Trees,state_encoded___unknown,state,0.0
+RSPM,Gradient-Boosted Trees,type_encoded_RIRUO,type,0.0
+RSPM,Gradient-Boosted Trees,type_encoded_Unknown,type,0.0
+RSPM,Gradient-Boosted Trees,type_encoded___unknown,type,0.0
+RSPM,Random Forest,no2_imputed,no2,0.3126878867978778
+RSPM,Random Forest,state_encoded_Uttar Pradesh,state,0.2010943592387921
+RSPM,Random Forest,state_encoded_Punjab,state,0.11033986188649585
+RSPM,Random Forest,so2_imputed,so2,0.08134487010536635
+RSPM,Random Forest,state_encoded_Delhi,state,0.04979178848420048
+RSPM,Random Forest,state_encoded_Kerala,state,0.042400048408152875
+RSPM,Random Forest,year_imputed,year,0.03281731626491716
+RSPM,Random Forest,state_encoded_Rajasthan,state,0.026966415392455756
+RSPM,Random Forest,state_encoded_Tamil Nadu,state,0.02546017425221726
+RSPM,Random Forest,month_imputed,month,0.021649774909690923
+RSPM,Random Forest,state_encoded_Maharashtra,state,0.016811140674274302
+RSPM,Random Forest,state_encoded_West Bengal,state,0.010978910498412903
+RSPM,Random Forest,state_encoded_Madhya Pradesh,state,0.01031713777105542
+RSPM,Random Forest,state_encoded_Jharkhand,state,0.009993114864242389
+RSPM,Random Forest,type_encoded_Industrial Area,type,0.006295064264347409
+RSPM,Random Forest,state_encoded_Chhattisgarh,state,0.005784470060003815
+RSPM,Random Forest,state_encoded_Mizoram,state,0.0057010270736520445
+RSPM,Random Forest,type_encoded_Sensitive Areas,type,0.004863407758012269
+RSPM,Random Forest,type_encoded_Industrial Areas,type,0.004815742544423867
+RSPM,Random Forest,state_encoded_Andhra Pradesh,state,0.0042342312614622015
+RSPM,Random Forest,state_encoded_Karnataka,state,0.003236621362632956
+RSPM,Random Forest,"type_encoded_Residential, Rural and other Areas",type,0.0032313404874604605
+RSPM,Random Forest,type_encoded_Residential and others,type,0.002724146227062955
+RSPM,Random Forest,state_encoded_Uttarakhand,state,0.0013705751374278171
+RSPM,Random Forest,state_encoded_Haryana,state,0.0011213209736272236
+RSPM,Random Forest,type_encoded_Sensitive Area,type,0.0010046413106616567
+RSPM,Random Forest,state_encoded_Puducherry,state,9.956386048598927E-4
+RSPM,Random Forest,state_encoded_Himachal Pradesh,state,6.987257954344349E-4
+RSPM,Random Forest,state_encoded_Goa,state,3.4844668388089655E-4
+RSPM,Random Forest,state_encoded_Assam,state,3.1485642039733497E-4
+RSPM,Random Forest,state_encoded_Nagaland,state,2.0439675867514807E-4
+RSPM,Random Forest,state_encoded_Bihar,state,1.2350707017650588E-4
+RSPM,Random Forest,state_encoded_Meghalaya,state,1.0652470359707887E-4
+RSPM,Random Forest,state_encoded_Jammu & Kashmir,state,9.59102604425979E-5
+RSPM,Random Forest,type_encoded_RIRUO,type,5.797037230432668E-5
+RSPM,Random Forest,type_encoded_Unknown,type,1.863532130543519E-5
+RSPM,Random Forest,state_encoded_Gujarat,state,0.0
+RSPM,Random Forest,state_encoded_Odisha,state,0.0
+RSPM,Random Forest,state_encoded_Chandigarh,state,0.0
+RSPM,Random Forest,state_encoded_Telangana,state,0.0
+RSPM,Random Forest,state_encoded_Dadra & Nagar Haveli,state,0.0
+RSPM,Random Forest,state_encoded_Daman & Diu,state,0.0
+RSPM,Random Forest,state_encoded_Uttaranchal,state,0.0
+RSPM,Random Forest,state_encoded_Arunachal Pradesh,state,0.0
+RSPM,Random Forest,state_encoded_Manipur,state,0.0
+RSPM,Random Forest,state_encoded___unknown,state,0.0
+RSPM,Random Forest,type_encoded___unknown,type,0.0
+SO2,Decision Tree,no2_imputed,no2,0.3177320911408865
+SO2,Decision Tree,year_imputed,year,0.21188244243299323
+SO2,Decision Tree,rspm_imputed,rspm,0.10748784711314378
+SO2,Decision Tree,state_encoded_Maharashtra,state,0.09087926093588664
+SO2,Decision Tree,state_encoded_West Bengal,state,0.08581998079360835
+SO2,Decision Tree,state_encoded_Gujarat,state,0.04421538801693716
+SO2,Decision Tree,state_encoded_Jharkhand,state,0.03281289121014966
+SO2,Decision Tree,month_imputed,month,0.017420848311552065
+SO2,Decision Tree,state_encoded_Himachal Pradesh,state,0.01440267342327953
+SO2,Decision Tree,state_encoded_Uttarakhand,state,0.007437746926114524
+SO2,Decision Tree,state_encoded_Puducherry,state,0.00728198008193577
+SO2,Decision Tree,state_encoded_Bihar,state,0.007228329432906212
+SO2,Decision Tree,state_encoded_Rajasthan,state,0.007073489258985883
+SO2,Decision Tree,type_encoded_Industrial Area,type,0.007018547928595317
+SO2,Decision Tree,state_encoded_Uttar Pradesh,state,0.00630579458143309
+SO2,Decision Tree,state_encoded_Karnataka,state,0.0048506589341129214
+SO2,Decision Tree,"type_encoded_Residential, Rural and other Areas",type,0.004819271752750862
+SO2,Decision Tree,state_encoded_Meghalaya,state,0.004554281908985203
+SO2,Decision Tree,state_encoded_Tamil Nadu,state,0.0037905612091857182
+SO2,Decision Tree,state_encoded_Madhya Pradesh,state,0.003498860973407849
+SO2,Decision Tree,state_encoded_Odisha,state,0.003246983300795082
+SO2,Decision Tree,state_encoded_Haryana,state,0.003241852770643706
+SO2,Decision Tree,type_encoded_Industrial Areas,type,0.0026736514357674547
+SO2,Decision Tree,state_encoded_Jammu & Kashmir,state,0.0018384806118424408
+SO2,Decision Tree,state_encoded_Kerala,state,0.0010509527748302457
+SO2,Decision Tree,type_encoded_Sensitive Area,type,0.0010150274625745177
+SO2,Decision Tree,type_encoded_Unknown,type,4.000139432132208E-4
+SO2,Decision Tree,type_encoded_Residential and others,type,2.0091333482886706E-5
+SO2,Decision Tree,state_encoded_Andhra Pradesh,state,0.0
+SO2,Decision Tree,state_encoded_Punjab,state,0.0
+SO2,Decision Tree,state_encoded_Assam,state,0.0
+SO2,Decision Tree,state_encoded_Delhi,state,0.0
+SO2,Decision Tree,state_encoded_Chhattisgarh,state,0.0
+SO2,Decision Tree,state_encoded_Goa,state,0.0
+SO2,Decision Tree,state_encoded_Mizoram,state,0.0
+SO2,Decision Tree,state_encoded_Chandigarh,state,0.0
+SO2,Decision Tree,state_encoded_Telangana,state,0.0
+SO2,Decision Tree,state_encoded_Nagaland,state,0.0
+SO2,Decision Tree,state_encoded_Daman & Diu,state,0.0
+SO2,Decision Tree,state_encoded_Dadra & Nagar Haveli,state,0.0
+SO2,Decision Tree,state_encoded_Uttaranchal,state,0.0
+SO2,Decision Tree,state_encoded_Manipur,state,0.0
+SO2,Decision Tree,state_encoded_Arunachal Pradesh,state,0.0
+SO2,Decision Tree,state_encoded___unknown,state,0.0
+SO2,Decision Tree,type_encoded_Sensitive Areas,type,0.0
+SO2,Decision Tree,type_encoded_RIRUO,type,0.0
+SO2,Decision Tree,type_encoded_Sensitive,type,0.0
+SO2,Decision Tree,type_encoded_Industrial,type,0.0
+SO2,Decision Tree,type_encoded_Residential,type,0.0
+SO2,Decision Tree,type_encoded___unknown,type,0.0
+SO2,Gradient-Boosted Trees,no2_imputed,no2,0.2117250203815933
+SO2,Gradient-Boosted Trees,year_imputed,year,0.17324088850293168
+SO2,Gradient-Boosted Trees,rspm_imputed,rspm,0.09158003070963135
+SO2,Gradient-Boosted Trees,state_encoded_Meghalaya,state,0.07416786799215587
+SO2,Gradient-Boosted Trees,state_encoded_Uttar Pradesh,state,0.03929364511026253
+SO2,Gradient-Boosted Trees,state_encoded_Puducherry,state,0.03869975794939464
+SO2,Gradient-Boosted Trees,state_encoded_West Bengal,state,0.03226404988536428
+SO2,Gradient-Boosted Trees,state_encoded_Maharashtra,state,0.029222597758436792
+SO2,Gradient-Boosted Trees,type_encoded_Industrial Area,type,0.02791837691961504
+SO2,Gradient-Boosted Trees,type_encoded_Industrial Areas,type,0.026007604852613178
+SO2,Gradient-Boosted Trees,state_encoded_Rajasthan,state,0.023594905957863663
+SO2,Gradient-Boosted Trees,state_encoded_Uttarakhand,state,0.022977488035420376
+SO2,Gradient-Boosted Trees,month_imputed,month,0.02133317789353057
+SO2,Gradient-Boosted Trees,state_encoded_Gujarat,state,0.02091472522241127
+SO2,Gradient-Boosted Trees,"type_encoded_Residential, Rural and other Areas",type,0.015631554351653826
+SO2,Gradient-Boosted Trees,state_encoded_Chandigarh,state,0.013877860301373302
+SO2,Gradient-Boosted Trees,state_encoded_Delhi,state,0.013350474193945869
+SO2,Gradient-Boosted Trees,state_encoded_Odisha,state,0.01300742061866782
+SO2,Gradient-Boosted Trees,type_encoded_Sensitive Area,type,0.012511219864164834
+SO2,Gradient-Boosted Trees,state_encoded_Chhattisgarh,state,0.010309798230708177
+SO2,Gradient-Boosted Trees,state_encoded_Madhya Pradesh,state,0.010135359523241884
+SO2,Gradient-Boosted Trees,state_encoded_Tamil Nadu,state,0.009859556291851587
+SO2,Gradient-Boosted Trees,state_encoded_Kerala,state,0.009665685551994648
+SO2,Gradient-Boosted Trees,state_encoded_Andhra Pradesh,state,0.009128710146326232
+SO2,Gradient-Boosted Trees,state_encoded_Jharkhand,state,0.008424370654054712
+SO2,Gradient-Boosted Trees,state_encoded_Haryana,state,0.007177476754518093
+SO2,Gradient-Boosted Trees,state_encoded_Uttaranchal,state,0.005935019073144429
+SO2,Gradient-Boosted Trees,type_encoded_Unknown,type,0.004714177456050686
+SO2,Gradient-Boosted Trees,state_encoded_Karnataka,state,0.004554823900061159
+SO2,Gradient-Boosted Trees,type_encoded_Residential and others,type,0.0044718260131448116
+SO2,Gradient-Boosted Trees,state_encoded_Himachal Pradesh,state,0.004453101282422779
+SO2,Gradient-Boosted Trees,state_encoded_Telangana,state,0.0032536890254089576
+SO2,Gradient-Boosted Trees,type_encoded_Sensitive Areas,type,0.0029278630274568664
+SO2,Gradient-Boosted Trees,state_encoded_Bihar,state,0.0016164697728508952
+SO2,Gradient-Boosted Trees,type_encoded_Industrial,type,0.0012362487435046176
+SO2,Gradient-Boosted Trees,state_encoded_Jammu & Kashmir,state,4.111390279871165E-4
+SO2,Gradient-Boosted Trees,state_encoded_Punjab,state,2.799029658866671E-4
+SO2,Gradient-Boosted Trees,state_encoded_Goa,state,1.2611605835546769E-4
+SO2,Gradient-Boosted Trees,state_encoded_Assam,state,0.0
+SO2,Gradient-Boosted Trees,state_encoded_Mizoram,state,0.0
+SO2,Gradient-Boosted Trees,state_encoded_Nagaland,state,0.0
+SO2,Gradient-Boosted Trees,state_encoded_Daman & Diu,state,0.0
+SO2,Gradient-Boosted Trees,state_encoded_Dadra & Nagar Haveli,state,0.0
+SO2,Gradient-Boosted Trees,state_encoded_Manipur,state,0.0
+SO2,Gradient-Boosted Trees,state_encoded_Arunachal Pradesh,state,0.0
+SO2,Gradient-Boosted Trees,state_encoded___unknown,state,0.0
+SO2,Gradient-Boosted Trees,type_encoded_RIRUO,type,0.0
+SO2,Gradient-Boosted Trees,type_encoded_Sensitive,type,0.0
+SO2,Gradient-Boosted Trees,type_encoded_Residential,type,0.0
+SO2,Gradient-Boosted Trees,type_encoded___unknown,type,0.0
+SO2,Random Forest,no2_imputed,no2,0.3312074386763681
+SO2,Random Forest,year_imputed,year,0.1531370027262526
+SO2,Random Forest,state_encoded_Maharashtra,state,0.11909225034921167
+SO2,Random Forest,rspm_imputed,rspm,0.07213595998904006
+SO2,Random Forest,state_encoded_West Bengal,state,0.06923949160986498
+SO2,Random Forest,month_imputed,month,0.03429369232271973
+SO2,Random Forest,state_encoded_Jharkhand,state,0.028266130717462506
+SO2,Random Forest,state_encoded_Gujarat,state,0.028195631496214773
+SO2,Random Forest,type_encoded_Industrial Area,type,0.023704775065410764
+SO2,Random Forest,state_encoded_Himachal Pradesh,state,0.020423269674897566
+SO2,Random Forest,state_encoded_Rajasthan,state,0.01982038672286864
+SO2,Random Forest,"type_encoded_Residential, Rural and other Areas",type,0.01733145254654547
+SO2,Random Forest,state_encoded_Meghalaya,state,0.013366481454125969
+SO2,Random Forest,state_encoded_Puducherry,state,0.012314128978645748
+SO2,Random Forest,type_encoded_Industrial Areas,type,0.008044274839158068
+SO2,Random Forest,state_encoded_Uttar Pradesh,state,0.006378153313839295
+SO2,Random Forest,state_encoded_Kerala,state,0.006222171240568099
+SO2,Random Forest,state_encoded_Uttarakhand,state,0.0042229097242994
+SO2,Random Forest,state_encoded_Andhra Pradesh,state,0.004159731177563461
+SO2,Random Forest,state_encoded_Bihar,state,0.0038736637696406965
+SO2,Random Forest,state_encoded_Delhi,state,0.0036704935677813718
+SO2,Random Forest,type_encoded_Residential and others,type,0.0030137346466156166
+SO2,Random Forest,state_encoded_Tamil Nadu,state,0.002967056730471938
+SO2,Random Forest,state_encoded_Odisha,state,0.0025739533790163525
+SO2,Random Forest,state_encoded_Karnataka,state,0.0018813601517817394
+SO2,Random Forest,state_encoded_Chandigarh,state,0.001696368680768372
+SO2,Random Forest,state_encoded_Madhya Pradesh,state,0.001557367246128296
+SO2,Random Forest,type_encoded_Sensitive Area,type,0.0012300926923926446
+SO2,Random Forest,type_encoded_Unknown,type,0.0012252768855180569
+SO2,Random Forest,state_encoded_Haryana,state,0.0011334558579607229
+SO2,Random Forest,type_encoded_Industrial,type,8.996577399867522E-4
+SO2,Random Forest,state_encoded_Punjab,state,5.650071203646211E-4
+SO2,Random Forest,state_encoded_Mizoram,state,4.8441513564736734E-4
+SO2,Random Forest,state_encoded_Chhattisgarh,state,4.047230053990338E-4
+SO2,Random Forest,state_encoded_Goa,state,3.5826935657497434E-4
+SO2,Random Forest,type_encoded_Sensitive Areas,type,3.089963588537592E-4
+SO2,Random Forest,state_encoded_Jammu & Kashmir,state,2.2210421630278456E-4
+SO2,Random Forest,state_encoded_Uttaranchal,state,1.7620616075694537E-4
+SO2,Random Forest,type_encoded_Residential,type,1.0455167743551701E-4
+SO2,Random Forest,state_encoded_Assam,state,5.05077835713759E-5
+SO2,Random Forest,type_encoded_RIRUO,type,3.563376712837942E-5
+SO2,Random Forest,type_encoded_Sensitive,type,7.934255054964786E-6
+SO2,Random Forest,state_encoded_Nagaland,state,3.837189790728277E-6
+SO2,Random Forest,state_encoded_Telangana,state,0.0
+SO2,Random Forest,state_encoded_Daman & Diu,state,0.0
+SO2,Random Forest,state_encoded_Dadra & Nagar Haveli,state,0.0
+SO2,Random Forest,state_encoded_Manipur,state,0.0
+SO2,Random Forest,state_encoded_Arunachal Pradesh,state,0.0
+SO2,Random Forest,state_encoded___unknown,state,0.0
+SO2,Random Forest,type_encoded___unknown,type,0.0
+SPM,Decision Tree,rspm_imputed,rspm,0.7830484992194878
+SPM,Decision Tree,year_imputed,year,0.0611870991269739
+SPM,Decision Tree,state_encoded_Uttar Pradesh,state,0.033918592683100005
+SPM,Decision Tree,no2_imputed,no2,0.029952238883014945
+SPM,Decision Tree,state_encoded_Delhi,state,0.021774753940152852
+SPM,Decision Tree,state_encoded_Rajasthan,state,0.021157136568089315
+SPM,Decision Tree,state_encoded_Punjab,state,0.012355715622268445
+SPM,Decision Tree,so2_imputed,so2,0.008857053073310294
+SPM,Decision Tree,month_imputed,month,0.005248081484888243
+SPM,Decision Tree,state_encoded_Kerala,state,0.004986519283115422
+SPM,Decision Tree,type_encoded_Industrial Area,type,0.004291060167795667
+SPM,Decision Tree,state_encoded_Goa,state,0.0032259661984967635
+SPM,Decision Tree,state_encoded_Jharkhand,state,0.0018395104760365176
+SPM,Decision Tree,type_encoded_Residential and others,type,0.00181075208257546
+SPM,Decision Tree,state_encoded_Madhya Pradesh,state,0.0015484720848857546
+SPM,Decision Tree,state_encoded_Maharashtra,state,9.316813028307724E-4
+SPM,Decision Tree,state_encoded_West Bengal,state,7.304833529387126E-4
+SPM,Decision Tree,"type_encoded_Residential, Rural and other Areas",type,6.222521551284356E-4
+SPM,Decision Tree,type_encoded_Sensitive,type,5.906185689746015E-4
+SPM,Decision Tree,state_encoded_Dadra & Nagar Haveli,state,5.249924341726468E-4
+SPM,Decision Tree,state_encoded_Karnataka,state,4.906186438001782E-4
+SPM,Decision Tree,state_encoded_Meghalaya,state,3.067822246129817E-4
+SPM,Decision Tree,type_encoded_Sensitive Areas,type,2.18147845675371E-4
+SPM,Decision Tree,type_encoded_Industrial Areas,type,2.0628487412013317E-4
+SPM,Decision Tree,state_encoded_Tamil Nadu,state,1.2235314074489695E-4
+SPM,Decision Tree,state_encoded_Gujarat,state,5.4334562809837856E-5
+SPM,Decision Tree,state_encoded_Andhra Pradesh,state,0.0
+SPM,Decision Tree,state_encoded_Odisha,state,0.0
+SPM,Decision Tree,state_encoded_Himachal Pradesh,state,0.0
+SPM,Decision Tree,state_encoded_Assam,state,0.0
+SPM,Decision Tree,state_encoded_Chandigarh,state,0.0
+SPM,Decision Tree,state_encoded_Chhattisgarh,state,0.0
+SPM,Decision Tree,state_encoded_Puducherry,state,0.0
+SPM,Decision Tree,state_encoded_Haryana,state,0.0
+SPM,Decision Tree,state_encoded_Bihar,state,0.0
+SPM,Decision Tree,state_encoded_Mizoram,state,0.0
+SPM,Decision Tree,state_encoded_Nagaland,state,0.0
+SPM,Decision Tree,state_encoded_Daman & Diu,state,0.0
+SPM,Decision Tree,state_encoded_Uttaranchal,state,0.0
+SPM,Decision Tree,state_encoded_Uttarakhand,state,0.0
+SPM,Decision Tree,state_encoded_Jammu & Kashmir,state,0.0
+SPM,Decision Tree,state_encoded_Manipur,state,0.0
+SPM,Decision Tree,state_encoded___unknown,state,0.0
+SPM,Decision Tree,type_encoded_Unknown,type,0.0
+SPM,Decision Tree,type_encoded_Sensitive Area,type,0.0
+SPM,Decision Tree,type_encoded_Industrial,type,0.0
+SPM,Decision Tree,type_encoded_Residential,type,0.0
+SPM,Decision Tree,type_encoded___unknown,type,0.0
+SPM,Gradient-Boosted Trees,rspm_imputed,rspm,0.43134116774498305
+SPM,Gradient-Boosted Trees,year_imputed,year,0.14322976224810877
+SPM,Gradient-Boosted Trees,no2_imputed,no2,0.06570487640188387
+SPM,Gradient-Boosted Trees,so2_imputed,so2,0.04857171536291081
+SPM,Gradient-Boosted Trees,month_imputed,month,0.034543431917185626
+SPM,Gradient-Boosted Trees,state_encoded_Punjab,state,0.02424238856331874
+SPM,Gradient-Boosted Trees,state_encoded_Uttar Pradesh,state,0.024217166786735293
+SPM,Gradient-Boosted Trees,state_encoded_Kerala,state,0.02268151469004068
+SPM,Gradient-Boosted Trees,state_encoded_Delhi,state,0.019460667554106345
+SPM,Gradient-Boosted Trees,state_encoded_Rajasthan,state,0.019221351300330796
+SPM,Gradient-Boosted Trees,state_encoded_Gujarat,state,0.01700027935223467
+SPM,Gradient-Boosted Trees,state_encoded_Goa,state,0.015879930456291234
+SPM,Gradient-Boosted Trees,state_encoded_Tamil Nadu,state,0.014681025739187949
+SPM,Gradient-Boosted Trees,state_encoded_Himachal Pradesh,state,0.014675620346319836
+SPM,Gradient-Boosted Trees,type_encoded_Industrial Areas,type,0.012387623953347205
+SPM,Gradient-Boosted Trees,state_encoded_Karnataka,state,0.010890459082856739
+SPM,Gradient-Boosted Trees,state_encoded_Assam,state,0.010413259317638963
+SPM,Gradient-Boosted Trees,state_encoded_Bihar,state,0.008948818089773684
+SPM,Gradient-Boosted Trees,state_encoded_Andhra Pradesh,state,0.008312668090244078
+SPM,Gradient-Boosted Trees,state_encoded_Jharkhand,state,0.007503312042029348
+SPM,Gradient-Boosted Trees,type_encoded_Unknown,type,0.006354057707502261
+SPM,Gradient-Boosted Trees,state_encoded_Meghalaya,state,0.0050889301909201115
+SPM,Gradient-Boosted Trees,state_encoded_Chhattisgarh,state,0.004889603391633165
+SPM,Gradient-Boosted Trees,state_encoded_West Bengal,state,0.0043770732174043675
+SPM,Gradient-Boosted Trees,state_encoded_Puducherry,state,0.004045265612060099
+SPM,Gradient-Boosted Trees,"type_encoded_Residential, Rural and other Areas",type,0.0034490275074590135
+SPM,Gradient-Boosted Trees,state_encoded_Madhya Pradesh,state,0.0030115439465164067
+SPM,Gradient-Boosted Trees,type_encoded_Residential and others,type,0.0024322555728821037
+SPM,Gradient-Boosted Trees,type_encoded_Sensitive,type,0.002283072782753736
+SPM,Gradient-Boosted Trees,type_encoded_Industrial Area,type,0.002106684329050952
+SPM,Gradient-Boosted Trees,type_encoded_Industrial,type,0.0016017778213016087
+SPM,Gradient-Boosted Trees,state_encoded_Chandigarh,state,0.0013756016791110664
+SPM,Gradient-Boosted Trees,type_encoded_Sensitive Area,type,0.001126424145850356
+SPM,Gradient-Boosted Trees,state_encoded_Dadra & Nagar Haveli,state,9.663533065177671E-4
+SPM,Gradient-Boosted Trees,state_encoded_Odisha,state,7.98529053477425E-4
+SPM,Gradient-Boosted Trees,state_encoded_Daman & Diu,state,7.732155032470573E-4
+SPM,Gradient-Boosted Trees,state_encoded_Haryana,state,4.406487437679964E-4
+SPM,Gradient-Boosted Trees,type_encoded_Sensitive Areas,type,3.4575222694455473E-4
+SPM,Gradient-Boosted Trees,state_encoded_Uttaranchal,state,3.228220464475971E-4
+SPM,Gradient-Boosted Trees,state_encoded_Maharashtra,state,2.461547734052358E-4
+SPM,Gradient-Boosted Trees,type_encoded_Residential,type,5.8167402219517316E-5
+SPM,Gradient-Boosted Trees,state_encoded_Mizoram,state,0.0
+SPM,Gradient-Boosted Trees,state_encoded_Nagaland,state,0.0
+SPM,Gradient-Boosted Trees,state_encoded_Uttarakhand,state,0.0
+SPM,Gradient-Boosted Trees,state_encoded_Jammu & Kashmir,state,0.0
+SPM,Gradient-Boosted Trees,state_encoded_Manipur,state,0.0
+SPM,Gradient-Boosted Trees,state_encoded___unknown,state,0.0
+SPM,Gradient-Boosted Trees,type_encoded___unknown,type,0.0
+SPM,Random Forest,rspm_imputed,rspm,0.5884452127600378
+SPM,Random Forest,state_encoded_Uttar Pradesh,state,0.11932224935265238
+SPM,Random Forest,no2_imputed,no2,0.09578843464444456
+SPM,Random Forest,year_imputed,year,0.04100174723722764
+SPM,Random Forest,state_encoded_Kerala,state,0.033844211005474314
+SPM,Random Forest,state_encoded_Delhi,state,0.033462345374677044
+SPM,Random Forest,state_encoded_Rajasthan,state,0.02791167320434333
+SPM,Random Forest,so2_imputed,so2,0.010429852320031883
+SPM,Random Forest,state_encoded_Punjab,state,0.00911415123107539
+SPM,Random Forest,month_imputed,month,0.006990079347338832
+SPM,Random Forest,state_encoded_Tamil Nadu,state,0.0066206507719902405
+SPM,Random Forest,type_encoded_Industrial Areas,type,0.0050374387641266005
+SPM,Random Forest,state_encoded_Goa,state,0.004966162234923061
+SPM,Random Forest,type_encoded_Industrial Area,type,0.0021631939114840413
+SPM,Random Forest,"type_encoded_Residential, Rural and other Areas",type,0.002068328236769692
+SPM,Random Forest,state_encoded_Gujarat,state,0.0016015290051769632
+SPM,Random Forest,state_encoded_Madhya Pradesh,state,0.0013781891247069572
+SPM,Random Forest,type_encoded_Residential and others,type,0.0013300290659399592
+SPM,Random Forest,state_encoded_Himachal Pradesh,state,0.001249160086665519
+SPM,Random Forest,state_encoded_West Bengal,state,0.0011031832313970085
+SPM,Random Forest,type_encoded_Unknown,type,0.0010244183621863103
+SPM,Random Forest,state_encoded_Karnataka,state,8.856097075696261E-4
+SPM,Random Forest,type_encoded_Sensitive Areas,type,7.946464686123532E-4
+SPM,Random Forest,state_encoded_Jharkhand,state,6.779082599178097E-4
+SPM,Random Forest,state_encoded_Assam,state,5.738861106114447E-4
+SPM,Random Forest,state_encoded_Maharashtra,state,4.5194373504097953E-4
+SPM,Random Forest,state_encoded_Andhra Pradesh,state,4.203877851265461E-4
+SPM,Random Forest,state_encoded_Chhattisgarh,state,3.2797996365446845E-4
+SPM,Random Forest,state_encoded_Haryana,state,2.3259896433903277E-4
+SPM,Random Forest,state_encoded_Bihar,state,1.8596381054380092E-4
+SPM,Random Forest,type_encoded_Sensitive,type,1.360345825184987E-4
+SPM,Random Forest,type_encoded_Industrial,type,1.3428323327511745E-4
+SPM,Random Forest,state_encoded_Chandigarh,state,1.0845719892668263E-4
+SPM,Random Forest,state_encoded_Odisha,state,6.00865281803264E-5
+SPM,Random Forest,state_encoded_Puducherry,state,5.360373690845921E-5
+SPM,Random Forest,state_encoded_Dadra & Nagar Haveli,state,4.863481110003944E-5
+SPM,Random Forest,state_encoded_Meghalaya,state,3.80391606830616E-5
+SPM,Random Forest,type_encoded_Residential,type,8.693659927681692E-6
+SPM,Random Forest,state_encoded_Nagaland,state,6.0876754920964785E-6
+SPM,Random Forest,state_encoded_Uttarakhand,state,2.4864844626085178E-6
+SPM,Random Forest,type_encoded_Sensitive Area,type,4.288504398401429E-7
+SPM,Random Forest,state_encoded_Mizoram,state,0.0
+SPM,Random Forest,state_encoded_Daman & Diu,state,0.0
+SPM,Random Forest,state_encoded_Uttaranchal,state,0.0
+SPM,Random Forest,state_encoded_Jammu & Kashmir,state,0.0
+SPM,Random Forest,state_encoded_Manipur,state,0.0
+SPM,Random Forest,state_encoded___unknown,state,0.0
+SPM,Random Forest,type_encoded___unknown,type,0.0

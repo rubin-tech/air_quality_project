@@ -1,0 +1,11 @@
+pollutant_1,pollutant_2,pearson_correlation,pairs_used
+so2,no2,0.3401,398437
+so2,rspm,0.1651,366238
+so2,spm,0.148,172192
+so2,pm2_5,0.036,9195
+no2,rspm,0.3697,383405
+no2,spm,0.3267,188940
+no2,pm2_5,0.5094,9218
+rspm,spm,0.8017,166446
+rspm,pm2_5,0.7547,9254
+spm,pm2_5,,0

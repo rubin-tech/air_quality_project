@@ -1,0 +1,17 @@
+column,missing_count,total_rows,missing_percent
+pm2_5,425754,435068,97.86
+spm,236908,435068,54.45
+agency,149466,435068,34.35
+stn_code,144077,435068,33.12
+rspm,40035,435068,9.2
+so2,34632,435068,7.96
+location_monitoring_station,27303,435068,6.28
+no2,16222,435068,3.73
+type,5357,435068,1.23
+date,7,435068,0.0
+location,3,435068,0.0
+month,7,435068,0.0
+sampling_date,3,435068,0.0
+state,0,435068,0.0
+type_group,0,435068,0.0
+year,7,435068,0.0

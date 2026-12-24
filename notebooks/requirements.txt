@@ -1,0 +1,7 @@
+# Python 3.14 (the notebooks were saved with 3.14.4)
+pyspark==4.1.1
+py4j==0.10.9.9
+numpy==2.3.5
+jupyterlab==4.5.10
+nbconvert==7.17.1
+ipykernel==7.2.0
